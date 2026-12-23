@@ -6,7 +6,7 @@
 
 **Software Development · IT Staffing · Technology Products**
 
-[Official Website](https://amalsoft.com/) · [LinkedIn](https://www.linkedin.com/company/amal-soft-solutions/) · [Business Enquiries](mailto:info@amalsoft.com)
+[Official Website](https://amalsoft.com/) · [LinkedIn](https://www.linkedin.com/company/amal-soft-solutions/) · [Engineering Portfolio](https://amalsoftsolutions.github.io/) · [Business Enquiries](mailto:info@amalsoft.com)
 
 Chennai, Tamil Nadu, India
 
